@@ -41,7 +41,7 @@
     "meow": "^9.0.0",
     "multimatch": "^5.0.0",
     "prettier": "^2.5.0",
-    "puppeteer": "^24.16.2",
+    "puppeteer": "^26.3.0",
     "strip-ansi": "^6.0.1",
     "svg-term-cli": "^2.1.1",
     "tempy": "^1.0.1",
